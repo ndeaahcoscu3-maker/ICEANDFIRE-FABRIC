@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "iceandfire",
+  "version": "0.0.1",
+  "name": "Ice and Fire (port Fabric no oficial)",
+  "authors": ["Alexthe666", "TheBv"],
+  "license": "LGPL-3.0",
+  "environment": "*",
+  "entrypoints": { "main": ["com.github.alexthe666.iceandfire.IceAndFire"], "client": ["com.github.alexthe666.citadel.animation.AnimationClient"] },
+  "depends": { "minecraft": "1.16.5", "fabricloader": ">=0.14.0", "fabric": "*" }
+}
